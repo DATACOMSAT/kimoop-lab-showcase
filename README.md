@@ -2,9 +2,9 @@
 
 ### Inclusive Offline-First Educational App · Ages 5–99 · Application éducative inclusive hors-ligne · 5 à 99 ans
 
-**Kimoop Lab** is a **100 % native Android** educational game (Kotlin + Jetpack Compose + Material 3) engineered for **calm, inclusive, lifelong learning** — from children (5–12) and teens (12–16) to young adults (16–21) and adults up to 99. Built as an AI-assisted engineering project under the **DATACOMSAT** studio-lab.
+**Kimoop Lab** is a **100 % native Android** educational game (Kotlin + Jetpack Compose + Material 3) engineered for **calm, inclusive, lifelong learning** — from children (5–12) and teens (12–16) to young adults (16–21) and adults up to 99.
 
-**Kimoop Lab** est un jeu éducatif Android **100 % natif** (Kotlin + Jetpack Compose + Material 3), conçu pour un **apprentissage calme, inclusif et tout au long de la vie** — des enfants (5–12 ans) et adolescents (12–16 ans) aux jeunes adultes (16–21 ans) et aux adultes jusqu'à 99 ans. Projet d'ingénierie assisté par IA au sein du studio-lab **DATACOMSAT**.
+**Kimoop Lab** est un jeu éducatif Android **100 % natif** (Kotlin + Jetpack Compose + Material 3), conçu pour un **apprentissage calme, inclusif et tout au long de la vie** — des enfants (5–12 ans) et adolescents (12–16 ans) aux jeunes adultes (16–21 ans) et aux adultes jusqu'à 99 ans.
 
 <p align="center">
   <img src="assets/home-fr.png" alt="Kimoop Lab v0.3.1 — Home / Accueil (FR)" width="240" />
@@ -160,7 +160,7 @@ Chaque question est adaptée à sa tranche d'âge : situations simples et concr�
   <strong>M.M</strong>
 </p>
 
-**© 2026 M.M — All Rights Reserved / Tous droits réservés.**
+**© 2009–2026 M.M — All Rights Reserved / Tous droits réservés.**
 
 This repository is strictly a public showcase and demo distribution by **DATACOMSAT**. The source code, complete multilingual question banks and content packs remain private and proprietary. See [LICENSE](LICENSE).
 
