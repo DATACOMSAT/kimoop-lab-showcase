@@ -1,8 +1,8 @@
-# Third-Party Notices — Kimoop Lab v0.3.6
+# Third-Party Notices — Kimoop Lab v0.3.7
 
 © 2009–2026 M.M — DATACOMSAT. Kimoop Lab itself is © 2009–2026 M.M — DATACOMSAT, All Rights Reserved (see `LICENSE`).
 
-Kimoop Lab includes the third-party libraries listed below. They are all distributed under the Apache License 2.0. The list comes from the release dependency report of the v0.3.6 build and was cross-checked with the library version files contained in the v0.3.6 APK.
+Kimoop Lab includes the third-party libraries listed below. They are all distributed under the Apache License 2.0. The list comes from the release dependency report of the v0.3.7 build and was cross-checked with the library version files contained in the v0.3.7 APK.
 
 | Library | Version | Licence |
 |---|---|---|
