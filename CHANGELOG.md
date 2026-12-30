@@ -2,9 +2,34 @@
 
 # Changelog — Kimoop Lab
 
+## [0.3.6] — 2026-12-30 — Access and security update
+
+Current and only supported release (`versionCode 10`). Supersedes v0.3.4 and earlier builds, which are obsolete.
+
+This release follows an **internal red team audit** and a counter-audit of the fixes, which approved it for publication.
+
+- **Age bands**: the 5–12, 12–16 and 16–21 bands are freely accessible, and the app opens without requiring a PIN.
+- **Adult band**: the adult band stays closed until a parental PIN is created, and asks for that PIN whenever it is opened. Importing content packs remains protected by the PIN.
+- **Content**: several adult-band questions were reworded as neutral, factual questions. Eleven health and money questions carry a note, in French, English and Arabic: general information, not medical or financial advice.
+
+### Security fixes (reference framework: OWASP MASVS)
+
+| ID | Severity | CVSS v3.1 | CWE | Affected versions | Fixed in | Description |
+|---|---|---|---|---|---|---|
+| KIMOOP-0.3.4-RT-01 (KL-05) | Medium | 4.6 | CWE-287, CWE-306 | <= 0.3.4 | 0.3.6 | Parental access control on the adult age band strengthened. |
+| KIMOOP-0.3.4-RT-02 (KL-07) | Low | 2.4 | CWE-312, CWE-916 | <= 0.3.4 | 0.3.6 | Protection of stored parental PIN data strengthened. |
+| KIMOOP-0.3.4-RT-03 (KL-11) | Low | 0.0 | CWE-1127, CWE-1059 | <= 0.3.4 | 0.3.6 | Release packaging cleaned up. |
+| KIMOOP-0.3.4-RT-04 | Low | 2.3 | CWE-307, CWE-367 | <= 0.3.5 | 0.3.6 | Parental access controls strengthened. |
+| KIMOOP-0.3.4-RT-05 | Low | 2.0 | CWE-841, CWE-672 | <= 0.3.4 | 0.3.6 | Parental control on content import strengthened. |
+| KIMOOP-0.3.4-RT-06 | Info | 0.0 | CWE-20, CWE-561 | <= 0.3.4 | 0.3.6 | Age-band validation of content strengthened. |
+| KIMOOP-0.3.5-RT-01 | Medium | 4.6 | CWE-667, CWE-400 | 0.3.5 | 0.3.6 | Reliability of parental access controls improved. |
+| KIMOOP-0.3.5-RT-03 | Low | 1.8 | CWE-367, CWE-307 | 0.3.5 | 0.3.6 | Parental access controls strengthened. |
+
+Third-party licence notices are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
 ## [0.3.4] — 2026-12-30 — Parental control & content authenticity hardening
 
-Current and only supported release (`versionCode 8`). Supersedes the demo v0.3.1 and all earlier builds, which are obsolete and withdrawn.
+Superseded by v0.3.6. This release superseded the demo v0.3.1 and all earlier builds, which are obsolete and withdrawn.
 
 Findings come from an **internal red team audit**, followed by a counter-audit of the fixes that approved v0.3.4 for publication. No critical or high-severity issue remains.
 

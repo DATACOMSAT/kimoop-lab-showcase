@@ -8,10 +8,10 @@ Kimoop Lab is an offline-first Android educational app distributed as a signed A
 
 | Version | Supported |
 | ------- | --------- |
-| 0.3.4   | :white_check_mark: |
-| <= 0.3.3 (including demo v0.3.1) | :x: (obsolete, withdrawn) |
+| 0.3.6   | :white_check_mark: |
+| <= 0.3.5 (including v0.3.4 and demo v0.3.1) | :x: (obsolete) |
 
-Security fixes are provided for the latest release only: **v0.3.4**.
+Security fixes are provided for the latest release only: **v0.3.6**.
 
 ## Security advisories
 
@@ -43,7 +43,7 @@ sha256sum -c SHA256SUMS.txt
 
 Release public key fingerprint (SHA-256 of the PEM file): `cdd7f2f77ef2892d5071a3023e9d2d46c2c05dc6c6258d9434c7c1ae483f8fce`.
 
-APK SHA-256 (v0.3.4): `2c1614f4290ab080414503416c2d634a7d08e9f11a8f98924d0b52c5f34a0194`.
+APK SHA-256 (v0.3.6): `bf825a26fd8410a74c2cc84c40035cb3d6971f738491dfd6512ecfa71a75cead`.
 
 ## Notes
 
