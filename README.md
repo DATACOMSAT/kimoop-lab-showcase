@@ -1,4 +1,4 @@
-# Kimoop Lab — v0.3.1 Studio HD
+# Kimoop Lab — v0.3.4 Studio HD
 
 ### Inclusive Offline-First Educational App · Ages 5–99 · Application éducative inclusive hors-ligne · 5 à 99 ans
 
@@ -14,10 +14,10 @@
   <img src="assets/badges.png" alt="Kimoop Lab v0.3.1 — Badges" width="240" />
 </p>
 
-> 📦 **Demo APK / APK de démonstration:** [**Release v0.3.1-demo**](https://github.com/DATACOMSAT/kimoop-lab-showcase/releases/tag/v0.3.1-demo) — signed release build · Android 7.0+ (API 24+) · **1.09 MiB (1 144 527 bytes)** · **0 permissions**
-> 🔐 **SHA-256:** `0cfb61a2bf006f5d2f447166bf8f3f1d45900670d1b06e87b8a25107f67da066`
-> 🎬 **4K UHD Showcase Video / Vidéo vitrine 4K UHD (16:9 landscape · paysage):** [`kimoop-lab-showcase-4k.mp4`](https://github.com/DATACOMSAT/kimoop-lab-showcase/releases/download/v0.3.1-demo/kimoop-lab-showcase-4k.mp4) (3840×2160, 30 fps)
-> 📱 **4K UHD Vertical Showcase Video / Vidéo vitrine 4K UHD verticale (9:16):** [`kimoop-lab-showcase-9x16-4k.mp4`](https://github.com/DATACOMSAT/kimoop-lab-showcase/releases/download/v0.3.1-demo/kimoop-lab-showcase-9x16-4k.mp4) (2160×3840, 30 fps)
+> 📦 **Release APK / APK :** [**Release v0.3.4**](https://github.com/DATACOMSAT/kimoop-lab-showcase/releases/tag/v0.3.4) — signed release build · Android 7.0+ (API 24+) · **1.15 MiB (1 209 864 bytes)** · **0 permissions**
+> 🔐 **SHA-256:** `2c1614f4290ab080414503416c2d634a7d08e9f11a8f98924d0b52c5f34a0194` — Ed25519-signed checksum list (`SHA256SUMS.txt.sig`)
+> 🎬 **4K UHD Showcase Video / Vidéo vitrine 4K UHD (16:9 landscape · paysage):** [`kimoop-lab-showcase-4k.mp4`](https://github.com/DATACOMSAT/kimoop-lab-showcase/releases/download/v0.3.4/kimoop-lab-showcase-4k.mp4) (3840×2160, 30 fps)
+> 📱 **4K UHD Vertical Showcase Video / Vidéo vitrine 4K UHD verticale (9:16):** [`kimoop-lab-showcase-9x16-4k.mp4`](https://github.com/DATACOMSAT/kimoop-lab-showcase/releases/download/v0.3.4/kimoop-lab-showcase-9x16-4k.mp4) (2160×3840, 30 fps)
 
 ---
 
@@ -28,14 +28,14 @@
 | **Native architecture · Architecture native** | Kotlin + Jetpack Compose + Material 3, **zero WebView**, offline-first. Native code only — no embedded browser. / Code natif uniquement, sans navigateur embarqué. |
 | **Privacy by design · Confidentialité native** | **0 Android permissions**, **0 ads**, **0 trackers**, fully playable offline. / **0 permission**, **0 publicité**, **0 traceur**, jouable entièrement hors-ligne. |
 | **Lightweight & signed · Léger et signé** | Signed release APK of **1.09 MiB**, APK Signature Scheme **v2 + v3** (RSA 2048), `minSdk 24` / `targetSdk 34`. |
-| **Quality assurance · Assurance qualité** | **34 / 34 automated unit tests passing** (0 failures, 0 errors, 0 skipped). / **34 / 34 tests unitaires automatisés au vert**. |
+| **Quality assurance · Assurance qualité** | **44 / 44 automated unit tests passing** (0 failures, 0 errors, 0 skipped). / **44 / 44 tests unitaires automatisés au vert**. |
 | **Fair answers · Réponses équitables** | **Balanced anti-repetition `ChoiceShuffler`** across every mode (Quiz, Flash Challenge, Target Mode, Guess the Shadow, Choose Your Career, Board Journey — 1P & 2P): balanced position bags, **no positional bias**, **≤ 2 identical positions in a row**, FR/EN/AR kept perfectly aligned. / Mélange équilibré des 4 positions de réponse dans tous les modes, sans biais, ≤ 2 répétitions consécutives. |
 | **Instant languages · Langues instantanées** | **Français · English · العربية** with full **right-to-left (RTL)** layout in Arabic, switched instantly. / Bascule instantanée FR / EN / AR avec mise en page RTL complète. |
 | **2-Player engine · Moteur 2 joueurs** | **Simultaneous 2-Player** play on one device: **Face-to-face 180°** or **Side-by-side**, with per-player scores. / 2 joueurs simultanés sur un seul appareil : face-à-face 180° ou côte-à-côte. |
-| **Family safety · Sécurité familiale** | **4 strictly isolated age tiers** (`5–12`, `12–16`, `16–21`, `Adults–99`) + **Math Adult Gate** protecting parental settings and advanced age bands. / 4 tranches d'âge isolées + Adult Gate (calcul) protégeant les réglages parentaux. |
+| **Family safety · Sécurité familiale** | **4 strictly isolated age tiers** (`5–12`, `12–16`, `16–21`, `Adults–99`) + **Adult Gate with optional parental PIN** protecting parental settings and advanced age bands; locked tiers stay locked after a restart (v0.3.4). / 4 tranches d'âge isolées + Adult Gate avec code parental (PIN) facultatif protégeant les réglages parentaux ; les tranches verrouillées le restent après redémarrage (v0.3.4). |
 | **Game modes · Modes de jeu** | *Board Journey / Parcours Plateau* (11 pillars), *Guess the Shadow / Devine l'ombre* (4 levels), *Free Quiz / Quiz libre*, *Target Mode / Mode Visée*, *Choose Your Career / Choisis ton métier* (22 careers), *Flash Challenge / Défi Éclair · 5 Q*; session lengths `10 / 20 / 30 / 50 Q`. |
 | **Progression** | Levels & XP, streaks, **12 progression badges**, personal progress tracking. / Niveaux et XP, séries, **12 badges**, suivi du progrès. |
-| **Content integrity · Intégrité du contenu** | Offline `.dcpack` content bundles verified with **SHA-256**, deterministic anti-fatigue and pillar-balancing logic, designed to scale to large multilingual question banks. / Packs `.dcpack` hors-ligne vérifiés par **SHA-256**. |
+| **Content integrity · Intégrité du contenu** | Offline `.dcpack` content bundles verified with an **Ed25519 signature** (v0.3.4; unsigned or modified packs are rejected), deterministic anti-fatigue and pillar-balancing logic, designed to scale to large multilingual question banks. / Packs `.dcpack` hors-ligne vérifiés par **signature Ed25519** (v0.3.4 ; un pack non signé ou modifié est rejeté). |
 | **Universal accessibility · Accessibilité universelle** | WCAG 2.2 AAA contrast, Okabe-Ito palettes + geometric symbols `▲ ● ■ ◆`, text up to 130 %, reduced motion, calm audio, break alerts — see below. |
 
 ---
@@ -143,13 +143,23 @@ Chaque question est adaptée à sa tranche d'âge : situations simples et concr�
 
 ---
 
-## 📦 Demo Release · Version de démonstration
+## 📦 Release · Version publiée
 
-- **Release:** [`v0.3.1-demo`](https://github.com/DATACOMSAT/kimoop-lab-showcase/releases/tag/v0.3.1-demo) — `versionName 0.3.1`, `versionCode 5`
-- **APK:** signed release · **1 144 527 bytes (1.09 MiB)** · 0 permissions · Android 7.0+ (API 24+)
-- **SHA-256:** `0cfb61a2bf006f5d2f447166bf8f3f1d45900670d1b06e87b8a25107f67da066`
-- **4K Showcase Video · Vidéo vitrine 4K (16:9 landscape · paysage):** [`kimoop-lab-showcase-4k.mp4`](https://github.com/DATACOMSAT/kimoop-lab-showcase/releases/download/v0.3.1-demo/kimoop-lab-showcase-4k.mp4) — 3840×2160 UHD, 30 fps
-- **4K Vertical Showcase Video · Vidéo vitrine 4K verticale (9:16):** [`kimoop-lab-showcase-9x16-4k.mp4`](https://github.com/DATACOMSAT/kimoop-lab-showcase/releases/download/v0.3.1-demo/kimoop-lab-showcase-9x16-4k.mp4) — 2160×3840 UHD, 30 fps
+- **Release:** [`v0.3.4`](https://github.com/DATACOMSAT/kimoop-lab-showcase/releases/tag/v0.3.4) — `versionName 0.3.4`, `versionCode 8`
+- **APK:** `kimoop-lab-v0.3.4-release-signed.apk` · signed release (APK Signature Scheme v2 + v3) · **1 209 864 bytes (1.15 MiB)** · 0 permissions · Android 7.0+ (API 24+)
+- **SHA-256:** `2c1614f4290ab080414503416c2d634a7d08e9f11a8f98924d0b52c5f34a0194`
+- **Verify · Vérifier:** download `SHA256SUMS.txt`, `SHA256SUMS.txt.sig` and `datacomsat-release-ed25519.pub.pem` from the release, then:
+
+  ```bash
+  openssl pkeyutl -verify -pubin -inkey datacomsat-release-ed25519.pub.pem -rawin -in SHA256SUMS.txt -sigfile SHA256SUMS.txt.sig
+  # expected · attendu : Signature Verified Successfully
+  sha256sum -c SHA256SUMS.txt
+  ```
+
+  Release public key fingerprint (SHA-256 of the PEM file) · Empreinte de la clé publique : `cdd7f2f77ef2892d5071a3023e9d2d46c2c05dc6c6258d9434c7c1ae483f8fce`.
+- **Security · Sécurité:** v0.3.4 is a parental-control and content-authenticity hardening release following an internal red team audit. The earlier demo v0.3.1 is obsolete and has been withdrawn. See [CHANGELOG.md](CHANGELOG.md) and [SECURITY.md](SECURITY.md). / La v0.3.4 renforce le contrôle parental et l'authenticité des contenus, à la suite d'un audit interne par notre équipe Red Team. La démo v0.3.1 est obsolète et retirée.
+- **4K Showcase Video · Vidéo vitrine 4K (16:9 landscape · paysage):** [`kimoop-lab-showcase-4k.mp4`](https://github.com/DATACOMSAT/kimoop-lab-showcase/releases/download/v0.3.4/kimoop-lab-showcase-4k.mp4) — 3840×2160 UHD, 30 fps
+- **4K Vertical Showcase Video · Vidéo vitrine 4K verticale (9:16):** [`kimoop-lab-showcase-9x16-4k.mp4`](https://github.com/DATACOMSAT/kimoop-lab-showcase/releases/download/v0.3.4/kimoop-lab-showcase-9x16-4k.mp4) — 2160×3840 UHD, 30 fps
 
 ---
 
