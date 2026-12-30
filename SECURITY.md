@@ -16,7 +16,7 @@ Security fixes are provided for the latest release only: **v0.3.4**.
 ## Security advisories
 
 - [Kimoop Lab security advisories](https://github.com/DATACOMSAT/kimoop-lab-showcase/security/advisories)
-- [CHANGELOG.md](CHANGELOG.md) — per-finding status and known limitations.
+- [CHANGELOG.md](CHANGELOG.md) — per-finding summary.
 
 ## Reporting a vulnerability
 
@@ -45,9 +45,9 @@ Release public key fingerprint (SHA-256 of the PEM file): `cdd7f2f77ef2892d5071a
 
 APK SHA-256 (v0.3.4): `2c1614f4290ab080414503416c2d634a7d08e9f11a8f98924d0b52c5f34a0194`.
 
-## For parents
+## Notes
 
-Set a 6-digit parental PIN in the adult gate settings. Until a PIN is set, the adult gate is a mental-arithmetic question, which is a comfort barrier, not a security control.
+A small number of low-severity hardening items are scheduled for the next release.
 
 ---
 
